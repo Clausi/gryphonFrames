@@ -26,6 +26,7 @@ Locales/enUS.lua       Base locale (every key), fallback for all languages
 Locales/deDE.lua       German translation
 Core/Init.lua          Namespace, saved variable defaults, module, command and event registry
 Core/Util.lua          Chat output, debug and memory helpers, defaults merging
+Core/OptionsPanel.lua  Options page from own controls on a canvas category
 Core/Main.lua          Bootstrap: saved variables, module lifecycle, slash commands
 Modules/TargetCastBar.lua  Makes the target cast bar movable in Edit Mode
 Modules/PlayerPowerTicks.lua  Shows the five second rule on the player frame
@@ -95,10 +96,12 @@ Modules add subcommands with `ns:RegisterCommand(name, handler, helpLines)`.
 ## Options
 
 All options live in `Modules/Options.lua` (Esc > Options > AddOns > GryphonFrames), loaded after
-the other modules. General options are on the main page; everything on unit frames goes into the
-"Unit Frames" subcategory and everything on tooltips into "Tooltips", one section per feature.
-Proxy settings read and write `ns.db` and `ns.charDb` through the getters and setters of the
-modules (e.g. `PlayerPowerTicks:SetManaEnabled`), so a change takes effect right away.
+the other modules. The page is built with `Core/OptionsPanel.lua` from own controls on a canvas
+category, not from Blizzard's settings list, whose reused controls would carry the addon's taint
+into Blizzard's settings (see the comment in that file). General options come first, then one
+section per feature ("Tooltips", "Player Frame"). The controls read and write `ns.db` and
+`ns.charDb` through the getters and setters of the modules (e.g. `PlayerPowerTicks:SetManaEnabled`),
+so a change takes effect right away.
 Opening the page by command is blocked in combat.
 
 ## License

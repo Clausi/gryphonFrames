@@ -52,10 +52,9 @@ read_globals = {
     "TooltipDataProcessor",
 
     -- UI helpers
-    "CreateSettingsListSectionHeaderInitializer",
     "DropdownButtonMixin",
+    "MinimalSliderWithSteppersMixin",
     "Settings",
-    "SettingsPanel",
 
     -- Frames
     "DEFAULT_CHAT_FRAME",

@@ -54,7 +54,6 @@ L["HELP_ITEM_LEVEL"] = "/gryphonframes itemlevel on||off - Gegenstandsstufe in T
 L["ITEM_LEVEL_ON"] = "Die Gegenstandsstufe in Tooltips ist für diesen Charakter an."
 L["ITEM_LEVEL_OFF"] = "Die Gegenstandsstufe in Tooltips ist für diesen Charakter aus."
 L["TOOLTIP_ITEM_LEVEL"] = "Gegenstandsstufe"
-L["OPTIONS_UNIT_FRAMES"] = "Einheitenfenster"
 L["OPTIONS_PLAYER_FRAME_HEADER"] = "Spielerfenster"
 L["HELP_MANA_RULE"] = "/gryphonframes mana on||off - Fünf-Sekunden-Regel am Spielerfenster"
 L["MANA_RULE_ON"] = "Die Fünf-Sekunden-Regel am Spielerfenster ist für diesen Charakter an."

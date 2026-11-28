@@ -56,7 +56,6 @@ L["HELP_ITEM_LEVEL"] = "/gryphonframes itemlevel on||off - show the item level i
 L["ITEM_LEVEL_ON"] = "The item level in tooltips is on for this character."
 L["ITEM_LEVEL_OFF"] = "The item level in tooltips is off for this character."
 L["TOOLTIP_ITEM_LEVEL"] = "Item Level"
-L["OPTIONS_UNIT_FRAMES"] = "Unit Frames"
 L["OPTIONS_PLAYER_FRAME_HEADER"] = "Player Frame"
 L["HELP_MANA_RULE"] = "/gryphonframes mana on||off - show the five second rule on the player frame"
 L["MANA_RULE_ON"] = "The five second rule on the player frame is on for this character."
