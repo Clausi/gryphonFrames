@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- After the GryphonFrames options page was shown, changing a Blizzard setting such as an action
+  bar could taint Edit Mode: opening it then failed with errors about secret values and blocked
+  targeting. The options page now uses its own controls instead of Blizzard's settings list. The
+  page can no longer be found with the search of the settings, and the subpages "Tooltips" and
+  "Unit Frames" are now sections on the main page.
+
 ## [0.4.0] - 2026-11-23
 
 ### Added
