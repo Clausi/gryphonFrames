@@ -52,7 +52,6 @@ read_globals = {
     "TooltipDataProcessor",
 
     -- UI helpers
-    "DropdownButtonMixin",
     "MinimalSliderWithSteppersMixin",
     "Settings",
 
